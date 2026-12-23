@@ -45,3 +45,6 @@ Optional dark purple theme inspired by [somdoku.nl](https://somdoku.nl), with ra
 
 ## Publishing to VioletOS
 This repository is structured for direct VioletOS installation (`Cargo.toml`, `app.txt`, and `src/main.rs` at the root, tagged with the `violetos` topic).
+
+## License & Attribution
+Licensed under the [Apache License 2.0](LICENSE). Any clones, mods, or redistributions must retain the attribution notices in [NOTICE](NOTICE) crediting Mattijs ([mattix.io](https://mattix.io)) and [somdoku.nl](https://somdoku.nl).
